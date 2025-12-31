@@ -1,0 +1,23 @@
+{
+  "name": "spotify",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gdemianishim/Spotify.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/gdemianishim/Spotify/issues"
+  },
+  "homepage": "https://github.com/gdemianishim/Spotify#readme",
+  "dependencies": {
+    "express": "^5.2.1",
+    "request": "^2.88.2"
+  }
+}
